@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>거리 탐정 | 360도 거리 사진으로 푸는 지도 퀴즈</title>
-  <meta name="description" content="거리 탐정은 한국과 세계의 360도 거리 사진을 살펴보고 지도에서 촬영 위치를 맞히는 무료 웹게임이에요. 혼자 도전하거나 친구를 초대해 점수를 겨뤄 보세요.">
+  <title>거리 탐정 | 로드뷰 위치 맞히기, 한국·세계 지도 퀴즈</title>
+  <meta name="description" content="한국과 세계의 360도 거리 사진을 보고 지도에서 촬영 위치를 맞혀 보세요. 설치 없이 혼자 또는 친구와 하는 무료 지리 퀴즈예요.">
   <meta name="theme-color" content="#eef4f5">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
-  <meta property="og:title" content="거리 탐정 | 360도 거리 사진으로 푸는 지도 퀴즈">
-  <meta property="og:description" content="표지판과 풍경을 단서로, 한국과 세계의 거리가 어디인지 맞혀 보세요.">
+  <meta property="og:title" content="거리 탐정 | 로드뷰 위치 맞히기">
+  <meta property="og:description" content="표지판과 풍경을 단서로 한국과 세계의 거리를 맞히는 무료 지도 퀴즈. 혼자 또는 친구와 해 보세요.">
   <meta property="og:url" content="https://ksw90313-collab.github.io/geoclick/">
   <meta property="og:image" content="https://ksw90313-collab.github.io/geoclick/og.png">
   <meta property="og:image:width" content="800">
@@ -19,6 +19,20 @@
   <link rel="canonical" href="https://ksw90313-collab.github.io/geoclick/">
   <link rel="icon" href="./pin.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./style.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoGame",
+      "name": "거리 탐정",
+      "url": "https://ksw90313-collab.github.io/geoclick/",
+      "inLanguage": "ko",
+      "genre": "지리 퀴즈",
+      "gamePlatform": "웹 브라우저",
+      "isAccessibleForFree": true,
+      "description": "한국과 세계의 360도 거리 사진을 보고 실제 촬영 위치를 지도에서 맞히는 게임. 혼자 하거나 친구와 대결할 수 있어요.",
+      "potentialAction": { "@type": "PlayAction", "target": "https://geo.baze.cloud/" }
+    }
+  </script>
 </head>
 <body>
   <a href="#main" class="skip">본문으로 건너뛰기</a>
@@ -29,9 +43,9 @@
   <main id="main" tabindex="-1">
     <section class="hero wrap" aria-labelledby="headline">
       <div class="intro">
-        <p class="tag">360도 거리 사진으로 푸는 지도 퀴즈</p>
+        <p class="tag">로드뷰로 푸는 한국·세계 지도 퀴즈</p>
         <h1 id="headline">이 거리는<br>어디일까요?</h1>
-        <p class="lede">표지판, 건물, 산 너머 풍경까지. 사진 속에 숨은 단서를 찾아 지도에 핀을 찍어 보세요.</p>
+        <p class="lede">거리 탐정은 360도 거리 사진을 보고 촬영 위치를 맞히는 무료 지리 게임이에요. 표지판이나 건물을 단서로 지도에 핀을 찍어 보세요.</p>
         <a class="play" href="https://geo.baze.cloud/">게임 시작 <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
         <p class="note">설치 없이 브라우저에서 바로 플레이해요.</p>
       </div>
@@ -48,10 +62,24 @@
           <li><span aria-hidden="true">02</span><h3>지도에 핀을 찍어요</h3><p>사진이 찍힌 것 같은 위치를 고른 뒤 추측을 확정해요.</p></li>
           <li><span aria-hidden="true">03</span><h3>정답과 점수를 확인해요</h3><p>실제 촬영 지점에 가까울수록 점수가 높아요. 한 라운드에 최대 5,000점이에요.</p></li>
         </ol>
+        <section class="dispatch" aria-labelledby="maps-title">
+          <h2 id="maps-title">어디부터 맞혀 볼까요?</h2>
+          <div class="map-notes">
+            <div><h3>한국 로드뷰 퀴즈</h3><p>카카오맵 로드뷰로 우리나라의 거리를 살펴봐요. 도로 안내판에 적힌 지명이나 버스 정류장 이름을 찾으면 어느 지역인지 좁히기 쉬워요.</p></div>
+            <div><h3>세계 지리 퀴즈</h3><p>세계의 거리 사진에서 표지판의 언어, 차량 통행 방향, 주변 지형을 비교해 보세요. 나라를 찾았다면 한 걸음 더 나아가 촬영 지점까지 맞혀 보세요.</p></div>
+          </div>
+        </section>
         <div class="challenge">
-          <div><h2>혼자 추리하거나, 친구와 겨뤄요</h2><p>1·3·5라운드 중에 고를 수 있어요. 혼자 연습하고, 한 기기를 번갈아 쓰거나 초대 링크로 친구와 같은 문제를 풀어 보세요.</p></div>
+          <div><h2>친구와 같은 장소를 맞혀 보세요</h2><p>1·3·5라운드 중에 골라 혼자 연습할 수 있어요. 함께라면 한 기기를 번갈아 쓰거나 초대 링크를 보내, 같은 거리 사진을 보고 누가 더 가까이 맞히는지 겨뤄 보세요.</p></div>
           <a class="play" href="https://geo.baze.cloud/">게임 시작</a>
         </div>
+        <section class="answers" aria-labelledby="answers-title">
+          <h2 id="answers-title">처음이라면</h2>
+          <dl>
+            <div><dt>휴대폰에서도 무료로 할 수 있나요?</dt><dd>네. 앱을 설치하지 않아도 휴대폰이나 컴퓨터 브라우저에서 바로 할 수 있어요.</dd></div>
+            <div><dt>핀을 찍으면 정답은 어떻게 확인하나요?</dt><dd>혼자 할 때는 추측을 확정하면 정답 위치와 얼마나 떨어졌는지 바로 나와요. 친구 초대 대결에서는 모두 제출하거나 시간이 끝나면 정답을 공개해요.</dd></div>
+          </dl>
+        </section>
       </div>
     </section>
   </main>

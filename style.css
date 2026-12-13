@@ -39,8 +39,19 @@ h2 { font-size: clamp(24px,3.1vw,38px); line-height: 1.28; letter-spacing: -.02e
 .steps span { color: var(--green); font-size: 14px; font-weight: 850; font-variant-numeric: tabular-nums; }
 h3 { font-size: 19px; margin: 7px 0 6px; }
 .steps p, .challenge p { color: var(--muted); font-size: 15px; max-width: 42ch; }
+.dispatch { padding-top: 29px; padding-bottom: 34px; border-top: 1px solid var(--line); }
+.map-notes { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 19px; }
+.map-notes > div { padding-inline-start: 15px; border-inline-start: 2px solid #87afaa; }
+.map-notes h3 { margin-top: 0; }
+.map-notes p, .answers dd { color: var(--muted); font-size: 15px; max-width: 45ch; }
 .challenge { display: flex; justify-content: space-between; align-items: center; gap: 24px; border-top: 1px solid var(--line); padding-top: 29px; }
 .challenge h2 { font-size: clamp(21px,2.4vw,28px); margin-bottom: 5px; }
+.answers { margin-top: 32px; padding-top: 27px; border-top: 1px solid var(--line); }
+.answers h2 { font-size: clamp(21px,2.4vw,28px); }
+.answers dl { margin: 15px 0 0; }
+.answers dl > div + div { margin-top: 14px; }
+.answers dt { font-weight: 780; line-height: 1.5; }
+.answers dd { margin: 2px 0 0; line-height: 1.74; }
 .footer { display: flex; justify-content: space-between; gap: 12px; align-items: center; min-height: 66px; color: var(--muted); font-size: 14px; }
 .footer a { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 4px; }
 @media (max-width: 700px) {
@@ -53,5 +64,6 @@ h3 { font-size: 19px; margin: 7px 0 6px; }
   .hero-art { max-width: 560px; }
   .how { padding-block: 32px; }
   .steps { grid-template-columns: 1fr; gap: 19px; margin-block: 20px 33px; }
+  .map-notes { grid-template-columns: 1fr; gap: 18px; }
   .challenge { align-items: flex-start; flex-direction: column; gap: 14px; }
 }
