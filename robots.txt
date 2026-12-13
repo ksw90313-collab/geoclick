@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ksw90313-collab.github.io/geoclick/sitemap.xml

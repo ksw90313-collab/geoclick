@@ -1,0 +1,57 @@
+:root {
+  color-scheme: light;
+  font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif;
+  --paper: #eef4f5; --snow: #f9fcfb; --ink: #152937; --muted: #455c64; --green: #07594d; --line: #b5cbcc;
+  background: var(--paper); color: var(--ink); word-break: keep-all;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+h1, h2, h3, p, figure { margin: 0; }
+h1, h2, h3 { text-wrap: balance; }
+p { line-height: 1.74; overflow-wrap: anywhere; }
+a { color: inherit; touch-action: manipulation; -webkit-tap-highlight-color: #07594d25; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid #9d4417; outline-offset: 5px; }
+.skip { position: absolute; top: 10px; left: 10px; z-index: 1; translate: 0 -160%; background: var(--snow); padding: 10px 16px; }
+.skip:focus { translate: 0; }
+.wrap { width: min(1120px, calc(100% - 64px)); margin-inline: auto; }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 77px; border-bottom: 1px solid var(--line); }
+.brand, nav, .play { display: inline-flex; align-items: center; }
+.brand { gap: 9px; font-weight: 850; text-decoration: none; font-size: 19px; }
+.brand:hover { color: var(--green); }
+nav { gap: 20px; font-size: 14px; font-weight: 750; }
+nav a { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 4px; }
+.top-play { padding: 0 15px; border: 1px solid #7d9b9c; border-radius: 6px; text-decoration: none; }
+.top-play:hover { background: #dceae9; }
+.hero { display: grid; grid-template-columns: 0.85fr 1.15fr; align-items: center; column-gap: clamp(23px,5vw,78px); padding-block: 62px 50px; }
+.tag { color: var(--green); font-size: 15px; font-weight: 800; margin-bottom: 15px; }
+h1 { font-size: clamp(52px, 7.1vw, 105px); line-height: 1.06; letter-spacing: -.02em; font-weight: 900; }
+.lede { max-width: 29ch; margin-block: 21px 27px; color: var(--muted); font-size: clamp(16px,1.5vw,20px); }
+.play { justify-content: center; gap: 20px; border-radius: 7px; min-height: 52px; padding: 0 23px; background: var(--green); color: #fff; font-size: 17px; font-weight: 800; text-decoration: none; white-space: nowrap; }
+.play:hover { background: #06483f; }
+.note { margin-top: 10px; font-size: 13px; color: var(--muted); }
+.hero-art img { display: block; width: 100%; height: auto; }
+figcaption { margin-top: 5px; color: var(--muted); font-size: 12px; line-height: 1.55; text-align: right; }
+.how { background: var(--snow); border-block: 1px solid var(--line); padding-block: 49px 36px; scroll-margin-top: 16px; }
+h2 { font-size: clamp(24px,3.1vw,38px); line-height: 1.28; letter-spacing: -.02em; font-weight: 850; }
+.steps { display: grid; grid-template-columns: repeat(3,1fr); gap: 30px; padding: 0; margin: 28px 0 58px; list-style: none; }
+.steps li { border-top: 2px solid var(--line); padding-top: 16px; }
+.steps span { color: var(--green); font-size: 14px; font-weight: 850; font-variant-numeric: tabular-nums; }
+h3 { font-size: 19px; margin: 7px 0 6px; }
+.steps p, .challenge p { color: var(--muted); font-size: 15px; max-width: 42ch; }
+.challenge { display: flex; justify-content: space-between; align-items: center; gap: 24px; border-top: 1px solid var(--line); padding-top: 29px; }
+.challenge h2 { font-size: clamp(21px,2.4vw,28px); margin-bottom: 5px; }
+.footer { display: flex; justify-content: space-between; gap: 12px; align-items: center; min-height: 66px; color: var(--muted); font-size: 14px; }
+.footer a { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 4px; }
+@media (max-width: 700px) {
+  .wrap { width: calc(100% - 36px); }
+  .top { min-height: 65px; }
+  nav { gap: 13px; }
+  .top-play { padding-inline: 9px; }
+  .hero { grid-template-columns: 1fr; gap: 25px; padding-block: 36px 32px; }
+  h1 { font-size: clamp(49px,11vw,76px); }
+  .hero-art { max-width: 560px; }
+  .how { padding-block: 32px; }
+  .steps { grid-template-columns: 1fr; gap: 19px; margin-block: 20px 33px; }
+  .challenge { align-items: flex-start; flex-direction: column; gap: 14px; }
+}
